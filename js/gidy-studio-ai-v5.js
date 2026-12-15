@@ -103,7 +103,7 @@
             <option value="academic">Academic</option>
             <option value="simple and easy to understand">Simple language</option>
           </select>
-          <button type="button" class="gt-primary" id="gidyTranslateRun">✦ Translate with Gemini</button>
+          <button type="button" class="gt-primary" id="gidyTranslateRun">✦ Translate with Gidy AI</button>
           <p id="gidyTranslateStatus" class="gt-muted" aria-live="polite"></p>
         </div>
         <div class="gt-card">
@@ -187,7 +187,7 @@
       }
 
       button.disabled = true;
-      status.textContent = "Translating with Gemini...";
+      status.textContent = "Gidy AI is translating...";
       resultBox.textContent = "";
 
       try {
@@ -239,6 +239,6 @@
       $("#gidyTranslateStatus").textContent = "";
     });
 
-    console.log("Gidy Studio Gemini AI integration loaded.");
+    console.log("Gidy Studio AI integration loaded.");
   });
 })();
